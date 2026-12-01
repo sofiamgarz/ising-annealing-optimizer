@@ -1,0 +1,16 @@
+[project]
+name = "ising-annealing-optimizer"
+version = "1.0.0"
+description = "C11 2D Ising Phase Transition simulator and Spin-Glass Simulated Annealing optimizer."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["python"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
